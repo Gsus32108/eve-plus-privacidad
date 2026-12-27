@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#0f3d34"/>
+  <g transform="translate(8 -17) scale(3.1)">
+    <path d="M104 132C120 138 131 135 137 126C143 116 157 120 155 132C152 149 130 159 100 157Z" fill="#a87067"/>
+    <path d="M80 82C108 82 122 108 122 132C122 151 106 158 80 158C54 158 38 151 38 132C38 108 52 82 80 82Z" fill="#c9958b"/>
+    <ellipse cx="80" cy="130" rx="28" ry="24" fill="#f8e4da"/>
+    <g fill="#a87067"><ellipse cx="57" cy="154" rx="14" ry="7"/><ellipse cx="103" cy="154" rx="14" ry="7"/></g>
+    <path d="M80 116v26M67 129h26" stroke="#ffb238" stroke-width="11" stroke-linecap="round"/>
+    <path d="M46 114Q46 130 60 131M114 114Q114 130 100 131" fill="none" stroke="#a87067" stroke-width="14" stroke-linecap="round"/>
+    <g fill="#c9958b"><circle cx="32" cy="38" r="12"/><circle cx="128" cy="38" r="12"/></g>
+    <g fill="#a87067"><circle cx="33" cy="39" r="6"/><circle cx="127" cy="39" r="6"/></g>
+    <path d="M80 18C116 18 139 38 139 66C139 94 114 108 80 108C46 108 21 94 21 66C21 38 44 18 80 18Z" fill="#c9958b"/>
+    <path d="M80 68C88 60 118 64 118 84C118 99 101 106 80 106C59 106 42 99 42 84C42 64 72 60 80 68Z" fill="#f8e4da"/>
+    <path d="M46 40Q54 31 66 28" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".35"/>
+    <g fill="#d4736f" opacity=".55"><ellipse cx="35" cy="79" rx="8.5" ry="5.5"/><ellipse cx="125" cy="79" rx="8.5" ry="5.5"/></g>
+    <path d="M50 82L30 87M51 89L33 97M110 82L130 87M109 89L127 97" fill="none" stroke="#43242a" stroke-width="2.2" stroke-linecap="round" opacity=".5"/>
+    <g fill="#43242a"><ellipse cx="52" cy="57" rx="9.5" ry="11"/><ellipse cx="108" cy="57" rx="9.5" ry="11"/><path d="M80 64C89 64 94 67 94 72C94 77 85 82 80 82C75 82 66 77 66 72C66 67 71 64 80 64Z"/><path d="M66 86Q74 90 80 86Q86 90 94 86Q93 103 80 103Q67 103 66 86Z"/></g>
+    <path d="M73 99Q80 91 87 99Q80 105 73 99Z" fill="#f0928c"/>
+    <g fill="#fff"><circle cx="55.5" cy="52.5" r="3.9"/><circle cx="111.5" cy="52.5" r="3.9"/><circle cx="49" cy="62" r="1.9"/><circle cx="105" cy="62" r="1.9"/></g>
+  </g>
+</svg>
